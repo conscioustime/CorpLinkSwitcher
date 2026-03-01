@@ -32,5 +32,10 @@ fi
     || /usr/libexec/PlistBuddy -c "Add :LSUIElement bool true" "${APP_PATH}/Contents/Info.plist"
 ) >/dev/null 2>&1
 
+# osacompile 自带签名会在后续修改 Info.plist/资源后失效，
+# 这里做一次最终 ad-hoc 重签名，避免“已损坏，无法打开”。
+codesign --force --deep --sign - "${APP_PATH}" >/dev/null
+codesign --verify --deep --strict "${APP_PATH}" >/dev/null
+
 touch "${APP_PATH}"
 echo "构建完成: ${APP_PATH}"
