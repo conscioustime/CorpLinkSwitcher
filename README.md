@@ -4,6 +4,9 @@
 
 适用于希望快速切换 CorpLink/飞连运行状态的场景，提供简洁交互与标准安装包（DMG 拖拽安装）。
 
+项目地址：`https://github.com/conscioustime/CorpLinkSwitcher`  
+Release 页面：`https://github.com/conscioustime/CorpLinkSwitcher/releases`
+
 ## 核心特性
 
 - 一键 `开启飞连` / `关闭飞连`
