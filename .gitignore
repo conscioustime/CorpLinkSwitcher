@@ -1,0 +1,9 @@
+.DS_Store
+dist/
+*.log
+
+# temporary icon build artifacts
+corplink-icon.iconset/
+
+# local built app in repository root
+CorpLinkSwitcher.app/
